@@ -51,6 +51,11 @@ class IsUrlTestCase(TestCase):
     def test_url_can_contain_dash(self):
         self.assertTrue(is_url('http://some-site-name.com'))
 
+    def test_url_can_contain_single_digit_port(self):
+        self.assertTrue(is_url('http://foo.com:8/x'))
+        self.assertTrue(is_url('http://localhost:5/'))
+        self.assertTrue(is_url('http://foo.com:8080/x'))
+
     def test_url_cannot_start_with_dash(self):
         self.assertFalse(is_url('http://-site.com'))
 
