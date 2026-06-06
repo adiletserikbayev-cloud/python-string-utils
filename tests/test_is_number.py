@@ -115,3 +115,7 @@ class IsNumberTestCase(TestCase):
         self.assertTrue(is_number('1e3'))
         self.assertTrue(is_number('50e2'))
         self.assertTrue(is_number('1.245e10'))
+        self.assertTrue(is_number('1E5'))
+        self.assertTrue(is_number('1e-5'))
+        self.assertTrue(is_number('1E-5'))
+        self.assertTrue(is_number('-2.5E3'))

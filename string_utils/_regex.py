@@ -4,7 +4,7 @@ import re
 
 # INTERNAL USE ONLY REGEX!
 
-NUMBER_RE = re.compile(r'^([+\-]?)((\d+)(\.\d+)?(e\d+)?|\.\d+)$')
+NUMBER_RE = re.compile(r'^([+\-]?)((\d+)(\.\d+)?([eE][+\-]?\d+)?|\.\d+)$')
 
 URLS_RAW_STRING = (
     r'([a-z-]+://)'  # scheme
