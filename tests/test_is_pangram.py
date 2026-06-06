@@ -28,3 +28,7 @@ class IsPangramTestCase(TestCase):
 
     def test_is_pangram_returns_true_if_pangram(self):
         self.assertTrue(is_pangram('The quick brown fox jumps over the lazy dog'))
+
+    def test_is_pangram_is_case_insensitive(self):
+        self.assertTrue(is_pangram('THE QUICK BROWN FOX JUMPS OVER THE LAZY DOG'))
+        self.assertTrue(is_pangram('The Quick Brown Fox Jumps Over The Lazy Dog'))

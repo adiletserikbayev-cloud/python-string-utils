@@ -510,7 +510,7 @@ def is_pangram(input_string: Any) -> bool:
     if not is_full_string(input_string):
         return False
 
-    return set(SPACES_RE.sub('', input_string)).issuperset(set(string.ascii_lowercase))
+    return set(SPACES_RE.sub('', input_string.lower())).issuperset(set(string.ascii_lowercase))
 
 
 def is_isogram(input_string: Any) -> bool:
